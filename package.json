@@ -1,0 +1,16 @@
+{
+  "name": "maker-lowcode-platform",
+  "version": "1.0.0",
+  "description": "对话式低代码开发平台",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter maker-backend dev\" \"pnpm --filter maker-frontend dev\"",
+    "dev:frontend": "pnpm --filter maker-frontend dev",
+    "dev:backend": "pnpm --filter maker-backend dev",
+    "build": "pnpm --filter maker-frontend build && pnpm --filter maker-backend build",
+    "start": "pnpm --filter maker-backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
